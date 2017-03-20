@@ -20,17 +20,17 @@ Both these tasks should not take more than 6 to 7 days, including all the docume
 
 ## Major Enhancements:-
 	
-* Knot insertion: BSpline class should grow a method insert_knot (or insert_knots). This can either wrap fitpack.insert directly, or reuse parts of it (e.g. retain the buffer swapping plumbing from _fitpack and reimplement the Fortran routine fitpack/fpinst.f in C or Cython).
+* **Knot insertion:** BSpline class should grow a method insert_knot (or insert_knots). This can either wrap fitpack.insert directly, or reuse parts of it (e.g. retain the buffer swapping plumbing from _fitpack and reimplement the Fortran routine fitpack/fpinst.f in C or Cython).
 Since fitpack.insert is already implemented for BSplines, wrapping around it would be the simplest solution as I perceive.
 
-* Root-finding: At a minimum, sproot should be wrapped into a method of BSpline class. Better still, it should be generalized to allow non-cubic splines. The interface should mirror PPoly.solve and PPoly.roots.
+* **Root-finding:** At a minimum, sproot should be wrapped into a method of BSpline class. Better still, it should be generalized to allow non-cubic splines. The interface should mirror PPoly.solve and PPoly.roots.
 This too can be done by imitating PPoly.roots and PPoly.solve.
 
 Both these tasks can be completed within 10 days time including all the documentation and tests.
 
 ##  BSpline Variations:-
 
-* Cardinal BSplines (BSplines with equidistant knots). We need representation, evaluation and construction. scipy.signal has some. The task here is to have an interface which is both compatible with regular b-splines and piecewise polynomials and is useful for the signal processing folks.
+* **Cardinal BSplines (BSplines with equidistant knots).** We need representation, evaluation and construction. scipy.signal has some. The task here is to have an interface which is both compatible with regular b-splines and piecewise polynomials and is useful for the signal processing folks.
 For implementing this feature I will have to read some material to get a good understanding of Cardinal BSplines and its implementation. The implementation in scipy.signal can be of help.
 These are two of the places (for now) I would start my study from,
 [Wikipedia](https://en.wikipedia.org/wiki/B-spline#Cardinal_B-spline), 
@@ -49,14 +49,14 @@ Both these tasks would take over a month for complete implementation.
 
 I am not sure about the scope of these additions. Also, if we decide to implement these, I am not quite sure they can be completed within the span of GSoC. Probably, we can just take up one of these tasks.
 
-* PSpline: The term P-spline stands for "penalized B-spline". It refers to using the B-spline representation where the coefficients are determined partly by the data to be fitted, and partly by an additional penalty function that aims to impose smoothness to avoid overfitting.
+* **PSpline:** The term P-spline stands for "penalized B-spline". It refers to using the B-spline representation where the coefficients are determined partly by the data to be fitted, and partly by an additional penalty function that aims to impose smoothness to avoid overfitting.
 Adequate literature can be found here,
 [Research Paper](https://projecteuclid.org/download/pdf_1/euclid.ss/1038425655). 
 SAS have already implemented it,
 [SAS Documentation](https://support.sas.com/documentation/cdl/en/statug/63033/HTML/default/viewer.htm#statug_transreg_sect020.htm).
 This feature could take up a lot of time, including documentation,tests,examples etc.
 
-* Non-Uniform Rational B-splines (NURBS):  Unlike simple B-splines, the control points each have a weight.
+* **Non-Uniform Rational B-splines (NURBS):**  Unlike simple B-splines, the control points each have a weight.
 The following literature can be helpful,
 [Wikipedia](https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline), 
 [Tutorial](https://www.rhino3d.com/nurbs). 

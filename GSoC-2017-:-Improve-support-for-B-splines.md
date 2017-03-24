@@ -66,15 +66,15 @@ It can be broken up into the following tasks,
 
 * Construct a separate class, 'CardinalBSpline' with 'BSpline' as the base class.
 
-* Add method '__call__' for evaluation: The formula used here will be a simplified version of what was used in BSpline. (See Reference)
+* Add method '__call__' for evaluation: The formula used here will be a simplified version of what was used in BSpline. (See [Reference](https://www.cs.unc.edu/~dm/UNC/COMP258/Papers/bsplbasic.pdf))
 
-* Add method 'basis_element': This method would utilize a simplified formula for constructing a Cardinal spline basis element like that in BSpline. (See Reference)
+* Add method 'basis_element': This method would utilize a simplified formula for constructing a Cardinal spline basis element like that in BSpline. (See [Reference](https://www.cs.unc.edu/~dm/UNC/COMP258/Papers/bsplbasic.pdf))
 
 * For other functionality (derivative, antiderivative and integral), wrap the methods of BSpline class.
 
 * Unit Tests and Documentation (with examples) for the class 'CardinalBSpline' and its methods.
 
-* Knot Insertion for Cardinal B-spline. (See Reference)[Adding this method would depend on the time available to us.]
+* Knot Insertion for Cardinal B-spline. (See [Reference](https://www.cs.unc.edu/~dm/UNC/COMP258/Papers/bsplbasic.pdf)) [Adding this method would depend on the time available to us.]
 
 ## Week 11: August 8 - August 14
 * Rework the tutorial for scipy.interpolate: The 1D interpolation section prominently recommends interp1d. We likely want to tone it down and recommend instead CubicSpline, Akima1DInterpolator, BSpline etc. This can be done after reading some basics about these algorithms and making the changes as required.

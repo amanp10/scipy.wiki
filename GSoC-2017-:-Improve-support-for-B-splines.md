@@ -22,18 +22,25 @@ This project aims to make the Univariate B-spline feature of scipy.interpolate m
 # Tasks:
 
 * Adding string aliases to the 'bc_type' keyword of 'make_interp_spline'.
+This is a simple task aimed at enabling string aliases like "natural" (like that in CubicSpline) in the 'bc_type' parameter of 'make_interp_spline'.
 
 * Convert a PPoly object to a BSpline object.
+This task requires a new method, like 'BSpline.from_ppoly(...)' which would convert a piecewise polynomial to a B-spline for a given knot sequence 't'.
 
 * Knot insertion.
+This task involves re-implementing 'fitpack.insert' as a method in BSpline for knot insertion. This would be done in Cython.
 
 * Root-finding.
+This task would involve imitating PPoly.solve and PPoly.roots for developing a new method in BSpline class for arbitrary spline orders.
 
 * Constructing periodic splines.
+This one involves solving the issue with banded matrices in FITPACK and re-implementing it in scipy.interpolate. 
 
 * Cardinal B-splines (B-splines with equidistant knots).
+This is the major part of the project. It would involve constructing a whole new class, with BSpline as base class and some new methods for its construction and evaluation.
 
 * Documentation for 'scipy.interpolate'.
+Documentation changes for scipy.interpolate, which would involve making the necessary changes to recommend CubicSpline, BSpline etc. for 1D-interpolation.
 
 # Timeline:
 

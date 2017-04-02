@@ -183,7 +183,7 @@ All the new features and methods would undergo additional, rigorous tests and do
 ### References:
 
 * "A Practical Guide to Splines" by Carl R de Boor
-* https://en.wikipedia.org/wiki/B-spline
-* http://www.uio.no/studier/emner/matnat/ifi/INF-MAT5340/v11/undervisningsmateriale/
-* http://faculty.cs.tamu.edu/schaefer/research/nonuniformLR.pdf
-* https://www.cs.unc.edu/~dm/UNC/COMP258/Papers/bsplbasic.pdf
+* <https://en.wikipedia.org/wiki/B-spline>
+* <http://www.uio.no/studier/emner/matnat/ifi/INF-MAT5340/v11/undervisningsmateriale/>
+* <http://faculty.cs.tamu.edu/schaefer/research/nonuniformLR.pdf>
+* <https://www.cs.unc.edu/~dm/UNC/COMP258/Papers/bsplbasic.pdf>
